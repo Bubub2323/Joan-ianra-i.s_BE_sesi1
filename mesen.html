@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Order Here</title>
+    <style>
+        body{
+            background-color: pink;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        form.order {
+            background-color: white;
+            width: 400px;
+            margin: 50px auto;
+            padding: 30px 40px;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            margin-top: 170px;
+            align-items: center;
+        }
+        form.order h1 {
+            color: #e91e63;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            color: #444;
+            margin-top: 15px;
+        }
+        .tombol{
+            background-color: gray;
+            color: yellow;
+            font-size: 12;
+            padding: 12px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+        .tombol:hover{
+            background-color: #ff1493;
+            transform: translateY(-3px);
+            box-shadow: 0px 6px 15px rgba(255, 105, 180, 0.5);
+        }
+        .tombo{background-color: gray;
+            margin-top: 40px;
+            color: yellow;
+            font-size: 12;
+            padding: 12px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: block;
+        }
+        .tombo:hover{
+            background-color: #ff1493;
+            transform: translateY(-3px);
+            box-shadow: 0px 6px 15px rgba(255, 105, 180, 0.5);
+        }
+        footer {
+            margin-top: 190px;
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 14px;
+            border-top: 2px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <form action="" class="order">
+        <h1>Order Heree!!!!</h1>
+        <label for="nama">Name:</label>
+        <input type="text" id="nama" nama="nama" placeholder="Masukan nama!!!:">
+
+        <label for="pizza">Pilih pizza</label>
+        <select name="pizza" id="pizza" required>
+            <option value="">--pilih pizza--</option>
+            <option value="ayam">pizza ayam</option>
+            <option value="babi">pizza babi</option>
+            <option value="jeruk">pizza jeruk</option>
+            <option value="apel">pizza apel</option>
+            <option value="laknak">pizza laknat</option>
+        </select>
+        <label for="jumlah">jumlah makanan</label>
+        <input type="int" name="jumlah" id="jumlah" required placeholder="masukan jumlah makanan">
+        <br>
+        <label for="minum">Pilih minum</label>
+        <select name="minum" id="minum"required>
+            <option value="">--pilih minum--</option>
+            <option value="green">green tea</option>
+            <option value="thai">thai tea</option>
+            <option value="ice">ice tea</option>
+            <option value="hot">hot tea</option>
+            <option value="shaw">shawtea</option>
+        </select>
+        <label for="jumlah">jumlah makanan</label>
+        <input type="int" name="jumlah" id="jumlah" required placeholder="masukan jumlah makanan">
+        <br>
+        <label for="meja">no meja</label>
+        <input type="int" name="meja" id="meja" required placeholder="masukan no meja">
+        <br>
+        <div class="btn">
+           <a href="menut1.html" class="tombol">food</a>
+           <a href="menut2.html" class="tombol">drink</a>
+           <a href="resto.html" class="tombol">back</a>
+           <a href="akhir.html" class="tombo">order now</a>
+        </div>
+    </form>
+    <footer>
+        &copy; 2025 Joan’s Project w terlalu sigma.
+    </footer>
+</body>
+</html>
